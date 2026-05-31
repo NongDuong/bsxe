@@ -1,0 +1,9 @@
+fastapi
+jinja2
+numpy
+opencv-python
+python-multipart
+torch
+torchvision
+ultralytics
+uvicorn[standard]
